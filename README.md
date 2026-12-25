@@ -54,5 +54,11 @@ ISBN 978-1-78728-638-2）のサンプルコードを参照しています。
 - [書籍情報（Packt）](https://www.packtpub.com/en-EC/product/scikit-learn-cookbook-second-edition-9781787286382)
 - [公式サンプルコード](https://github.com/PacktPublishing/scikit-learn-Cookbook-Second-Edition)
 - [公式サンプルコードのMIT License（Copyright (c) 2017 Packt）](https://github.com/PacktPublishing/scikit-learn-Cookbook-Second-Edition/blob/master/LICENSE)
+<<<<<<< HEAD
 
 公式サンプルコードのコピーまたは実質的な部分を再配布する場合は、上流の著作権表示と許諾文を含める必要があります。外部データセットの利用条件は、各配布元を参照してください。
+=======
+- [同梱のMIT License（Packt公式サンプルコード）](LICENSES/Packt-scikit-learn-Cookbook-Second-Edition.txt)
+
+公式サンプルコードのコピーまたは実質的な部分を再配布する場合は、上流の著作権表示と許諾文を含める必要があります。外部データセットの利用条件は、各配布元を参照してください。
+>>>>>>> 166b879 (docs: include Packt MIT license and link it from README)
